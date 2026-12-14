@@ -1,0 +1,45 @@
+{
+  "profile": {
+    "sat": 1480,
+    "gpa_unweighted": 3.85,
+    "metric_value": 38
+  },
+  "schools": [
+    {
+      "name": "Highly selective U",
+      "system": "holistic",
+      "admit_rate": 0.05,
+      "sat_25": 1500,
+      "sat_75": 1570,
+      "test_policy": "required"
+    },
+    {
+      "name": "Selective U",
+      "system": "holistic",
+      "admit_rate": 0.35,
+      "sat_25": 1380,
+      "sat_75": 1500,
+      "test_policy": "optional"
+    },
+    {
+      "name": "Large public",
+      "system": "holistic",
+      "admit_rate": 0.7,
+      "sat_25": 1200,
+      "sat_75": 1380
+    },
+    {
+      "name": "UK uni (IB 38 typical)",
+      "system": "formula",
+      "typical_offer": 38,
+      "margin": 3
+    },
+    {
+      "name": "UK medicine",
+      "system": "formula",
+      "typical_offer": 38,
+      "margin": 3,
+      "selective_overlay": true
+    }
+  ]
+}

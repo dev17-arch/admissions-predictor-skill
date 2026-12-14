@@ -1,0 +1,9 @@
+{
+  "academic": "2+",
+  "extracurricular": "2",
+  "athletic": "4",
+  "personal": "3+",
+  "support": ["2", "3+", "3+"],
+  "recruited_athlete": false,
+  "admit_rate": 0.04
+}
