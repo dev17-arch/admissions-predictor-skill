@@ -42,11 +42,11 @@ Missing: TMUA (Imperial requires it) — next sitting ...
 
 ## Install
 
-**Claude apps (claude.ai / desktop):** download `admissions-predictor.skill` from [Releases](../../releases) or `dist/`, then add it under *Settings → Capabilities → Skills* (if your plan/organization allows custom skills).
+**Claude apps (claude.ai / desktop):** download [`admissions-predictor.skill`](https://github.com/dev17-arch/admissions-predictor-skill/raw/main/dist/admissions-predictor.skill) from `dist/`, then add it under *Settings → Capabilities → Skills* (if your plan/organization allows custom skills).
 
 **Claude Code:**
 ```bash
-git clone https://github.com/<you>/admissions-predictor-skill
+git clone https://github.com/dev17-arch/admissions-predictor-skill
 cp -r admissions-predictor-skill/admissions-predictor ~/.claude/skills/
 ```
 
